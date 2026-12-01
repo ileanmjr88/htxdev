@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T09:33:43Z",
+  "generated_at": "2026-12-01T21:29:30Z",
   "events": [
     {
       "id": "tribe:iondistrict.com?id=68238",
@@ -272,6 +272,104 @@
       "sources": 1
     },
     {
+      "id": "tribe:iondistrict.com?id=68745",
+      "title": "Rice Tech Transfer Office Hours",
+      "excerpt": "Have an idea, startup, or company looking for innovative technology? Meet with the Rice University Office of Technology Transfer during office hours at The Ion to explore how university research can power your next…",
+      "start": "2026-12-04T16:00:00Z",
+      "end": "2026-12-04T17:30:00Z",
+      "group": {
+        "slug": "ion-district",
+        "name": "Ion District",
+        "url": "https://iondistrict.com"
+      },
+      "venue": {
+        "name": "Ion",
+        "address": "4201 Main St",
+        "city": "Houston",
+        "state": "TX",
+        "zip": "77002",
+        "url": "https://iondistrict.com"
+      },
+      "url": "https://iondistrict.com/event/rice-tech-transfer-office-hours-11/",
+      "categories": [
+        "startup"
+      ],
+      "sources": 1
+    },
+    {
+      "id": "tribe:iondistrict.com?id=68747",
+      "title": "SCORE Office Hours",
+      "excerpt": "About SCORE Office Hours",
+      "start": "2026-12-04T16:00:00Z",
+      "end": "2026-12-04T17:30:00Z",
+      "group": {
+        "slug": "ion-district",
+        "name": "Ion District",
+        "url": "https://iondistrict.com"
+      },
+      "venue": {
+        "name": "Ion",
+        "address": "4201 Main St",
+        "city": "Houston",
+        "state": "TX",
+        "zip": "77002",
+        "url": "https://iondistrict.com"
+      },
+      "url": "https://iondistrict.com/event/score-office-hours-62/",
+      "categories": [
+        "startup"
+      ],
+      "sources": 1
+    },
+    {
+      "id": "tribe:iondistrict.com?id=68750",
+      "title": "Think Visual Houston Meetup with Megan Ratto",
+      "excerpt": "Join visual thinkers from all walks of life for a chill meetup at The Ion, where creativity meets visuals and fresh ideas flow freely.",
+      "start": "2026-12-04T16:30:00Z",
+      "end": "2026-12-04T18:00:00Z",
+      "group": {
+        "slug": "ion-district",
+        "name": "Ion District",
+        "url": "https://iondistrict.com"
+      },
+      "venue": {
+        "name": "Ion",
+        "address": "4201 Main St",
+        "city": "Houston",
+        "state": "TX",
+        "zip": "77002",
+        "url": "https://iondistrict.com"
+      },
+      "url": "https://iondistrict.com/event/think-visual-houston-meetup-with-megan-ratto/",
+      "categories": [
+        "startup"
+      ],
+      "sources": 1
+    },
+    {
+      "id": "ics:dunmq90cjgatqiqbbl2e5ra7eq@google.com",
+      "title": "(Canceled this week, check back next week)  Houston Linux - Social at Finn MacCool's",
+      "excerpt": "Awesome HLUG party at Finn MacCool's! Food is whatever you want to bring. See you all there!",
+      "start": "2026-12-05T03:00:00Z",
+      "end": "2026-12-05T07:00:00Z",
+      "group": {
+        "slug": "houston-linux-user-group",
+        "name": "Houston Linux User Group",
+        "url": "https://www.houstonlinux.org/"
+      },
+      "venue": {
+        "name": "Finn MacCool’s Irish Bar",
+        "address": "1127 Eldridge Pkwy Suite 600",
+        "city": "Houston",
+        "state": "TX",
+        "zip": "77077"
+      },
+      "categories": [
+        "dev"
+      ],
+      "sources": 1
+    },
+    {
       "id": "ics:dunmq90cjgatqiqbbl2e5ra7eq@google.com_20261205T030000Z",
       "title": "Houston Linux - Social at Finn MacCool's",
       "excerpt": "Awesome HLUG party at Finn MacCool's! Food is whatever you want to bring. See you all there!",
@@ -418,6 +516,57 @@
       "sources": 1
     },
     {
+      "id": "tribe:iondistrict.com?id=68753",
+      "title": "Social Media Breakfast: Gift of Guidance",
+      "excerpt": "Make a difference this holiday season and learn something new at the same time!",
+      "start": "2026-12-11T14:30:00Z",
+      "end": "2026-12-11T16:30:00Z",
+      "group": {
+        "slug": "ion-district",
+        "name": "Ion District",
+        "url": "https://iondistrict.com"
+      },
+      "venue": {
+        "name": "Ion",
+        "address": "4201 Main St",
+        "city": "Houston",
+        "state": "TX",
+        "zip": "77002",
+        "url": "https://iondistrict.com"
+      },
+      "url": "https://iondistrict.com/event/social-media-breakfast-gift-of-guidance/",
+      "register_url": "https://www.eventbrite.com/e/2026-smbhou-gift-of-guidance-tickets-2002638184720?aff=odcleoeventsincollection",
+      "categories": [
+        "startup"
+      ],
+      "sources": 1
+    },
+    {
+      "id": "tribe:iondistrict.com?id=68756",
+      "title": "SCORE Office Hours",
+      "excerpt": "About SCORE Office Hours",
+      "start": "2026-12-11T16:00:00Z",
+      "end": "2026-12-11T17:30:00Z",
+      "group": {
+        "slug": "ion-district",
+        "name": "Ion District",
+        "url": "https://iondistrict.com"
+      },
+      "venue": {
+        "name": "Ion",
+        "address": "4201 Main St",
+        "city": "Houston",
+        "state": "TX",
+        "zip": "77002",
+        "url": "https://iondistrict.com"
+      },
+      "url": "https://iondistrict.com/event/score-office-hours-63/",
+      "categories": [
+        "startup"
+      ],
+      "sources": 1
+    },
+    {
       "id": "ics:dunmq90cjgatqiqbbl2e5ra7eq@google.com_20261212T030000Z",
       "title": "Houston Linux - Social at Finn MacCool's",
       "excerpt": "Awesome HLUG party at Finn MacCool's! Food is whatever you want to bring. See you all there!",
@@ -461,6 +610,58 @@
       },
       "room": "Conference Room 029 – 030",
       "url": "https://iondistrict.com/event/angel-investing-101-13/",
+      "categories": [
+        "startup"
+      ],
+      "sources": 1
+    },
+    {
+      "id": "tribe:iondistrict.com?id=68760",
+      "title": "Houston Pitch Nights at The Ion: What Goes Into Your Pitch Deck",
+      "excerpt": "Hello friends!",
+      "start": "2026-12-16T00:00:00Z",
+      "end": "2026-12-16T01:30:00Z",
+      "group": {
+        "slug": "ion-district",
+        "name": "Ion District",
+        "url": "https://iondistrict.com"
+      },
+      "venue": {
+        "name": "Ion",
+        "address": "4201 Main St",
+        "city": "Houston",
+        "state": "TX",
+        "zip": "77002",
+        "url": "https://iondistrict.com"
+      },
+      "url": "https://iondistrict.com/event/houston-pitch-nights-at-the-ion-what-goes-into-your-pitch-deck-2/",
+      "register_url": "https://luma.com/fwo5t7zm",
+      "categories": [
+        "startup"
+      ],
+      "sources": 1
+    },
+    {
+      "id": "tribe:iondistrict.com?id=68762",
+      "title": "Perfecting Your Pitch",
+      "excerpt": "Whether you’re a budding entrepreneur, a visionary startup owner, or a tech aficionado, this event is tailor-made for you. Join us and discover the indispensable value of a compelling pitch deck.",
+      "start": "2026-12-16T23:30:00Z",
+      "end": "2026-12-17T00:30:00Z",
+      "group": {
+        "slug": "ion-district",
+        "name": "Ion District",
+        "url": "https://iondistrict.com"
+      },
+      "venue": {
+        "name": "Ion",
+        "address": "4201 Main St",
+        "city": "Houston",
+        "state": "TX",
+        "zip": "77002",
+        "url": "https://iondistrict.com"
+      },
+      "room": "Conference Room 028",
+      "url": "https://iondistrict.com/event/perfecting-your-pitch-38/",
       "categories": [
         "startup"
       ],
@@ -513,6 +714,32 @@
       },
       "url": "https://iondistrict.com/event/houston-startup-speedrun-11/",
       "register_url": "https://www.eventbrite.com/e/wades-houston-startup-speedrun-at-the-ion-tickets-1988360089553?aff=erelexpmlt",
+      "categories": [
+        "startup"
+      ],
+      "sources": 1
+    },
+    {
+      "id": "tribe:iondistrict.com?id=68765",
+      "title": "Women In Wealth",
+      "excerpt": "WOMEN IN WEALTH SERIES",
+      "start": "2026-12-17T17:00:00Z",
+      "end": "2026-12-17T20:00:00Z",
+      "group": {
+        "slug": "ion-district",
+        "name": "Ion District",
+        "url": "https://iondistrict.com"
+      },
+      "venue": {
+        "name": "Ion",
+        "address": "4201 Main St",
+        "city": "Houston",
+        "state": "TX",
+        "zip": "77002",
+        "url": "https://iondistrict.com"
+      },
+      "url": "https://iondistrict.com/event/women-in-wealth-3/",
+      "register_url": "https://www.eventbrite.com/e/women-in-wealth-tickets-2000660707031",
       "categories": [
         "startup"
       ],
@@ -644,6 +871,56 @@
       },
       "url": "https://iondistrict.com/event/nasa-office-hours-28/",
       "register_url": "https://docs.google.com/forms/d/e/1FAIpQLSfOaWd356QyOBTRkvJmYvwsnpn0ikAAG-8Xy46fQrYlzrONAw/viewform",
+      "categories": [
+        "startup"
+      ],
+      "sources": 1
+    },
+    {
+      "id": "tribe:iondistrict.com?id=68767",
+      "title": "SCORE Office Hours",
+      "excerpt": "About SCORE Office Hours",
+      "start": "2026-12-18T16:00:00Z",
+      "end": "2026-12-18T17:30:00Z",
+      "group": {
+        "slug": "ion-district",
+        "name": "Ion District",
+        "url": "https://iondistrict.com"
+      },
+      "venue": {
+        "name": "Ion",
+        "address": "4201 Main St",
+        "city": "Houston",
+        "state": "TX",
+        "zip": "77002",
+        "url": "https://iondistrict.com"
+      },
+      "url": "https://iondistrict.com/event/score-office-hours-64/",
+      "categories": [
+        "startup"
+      ],
+      "sources": 1
+    },
+    {
+      "id": "tribe:iondistrict.com?id=68769",
+      "title": "Rice Tech Transfer Office Hours",
+      "excerpt": "Have an idea, startup, or company looking for innovative technology? Meet with the Rice University Office of Technology Transfer during office hours at The Ion to explore how university research can power your next…",
+      "start": "2026-12-18T16:00:00Z",
+      "end": "2026-12-18T17:30:00Z",
+      "group": {
+        "slug": "ion-district",
+        "name": "Ion District",
+        "url": "https://iondistrict.com"
+      },
+      "venue": {
+        "name": "Ion",
+        "address": "4201 Main St",
+        "city": "Houston",
+        "state": "TX",
+        "zip": "77002",
+        "url": "https://iondistrict.com"
+      },
+      "url": "https://iondistrict.com/event/rice-tech-transfer-office-hours-12/",
       "categories": [
         "startup"
       ],
