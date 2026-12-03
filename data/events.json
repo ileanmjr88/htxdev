@@ -1,32 +1,6 @@
 {
-  "generated_at": "2026-12-03T09:33:28Z",
+  "generated_at": "2026-12-03T21:27:32Z",
   "events": [
-    {
-      "id": "tribe:iondistrict.com?id=68401",
-      "title": "What CEOs, CCOs, and CXOs Should Know Before Hiring Another BD Team",
-      "excerpt": "Before you hire another BD person, find out whether the real problem is your team, your strategy, or the commercial system behind both. What CEOs, CCOs, and CXOs Should Know Before Hiring Another BD TeamYour pipeline is…",
-      "start": "2026-12-03T18:00:00Z",
-      "end": "2026-12-03T19:00:00Z",
-      "group": {
-        "slug": "ion-district",
-        "name": "Ion District",
-        "url": "https://iondistrict.com"
-      },
-      "venue": {
-        "name": "Ion",
-        "address": "4201 Main St",
-        "city": "Houston",
-        "state": "TX",
-        "zip": "77002",
-        "url": "https://iondistrict.com"
-      },
-      "url": "https://iondistrict.com/event/what-ceos-ccos-and-cxos-should-know-before-hiring-another-bd-team-2/",
-      "register_url": "https://www.eventbrite.com/e/2003936345554?aff=oddtdtcreator",
-      "categories": [
-        "startup"
-      ],
-      "sources": 1
-    },
     {
       "id": "tribe:iondistrict.com?id=53932",
       "title": "Ion District Holiday Block Party x Jingle Mingle 4.0",
