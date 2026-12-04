@@ -1,32 +1,6 @@
 {
-  "generated_at": "2026-12-03T21:27:32Z",
+  "generated_at": "2026-12-04T09:26:45Z",
   "events": [
-    {
-      "id": "tribe:iondistrict.com?id=53932",
-      "title": "Ion District Holiday Block Party x Jingle Mingle 4.0",
-      "excerpt": "Celebrate the season with Houston’s innovation and startup community at the Ion District Holiday Block Party!",
-      "start": "2026-12-03T22:00:00Z",
-      "end": "2026-12-04T01:00:00Z",
-      "group": {
-        "slug": "ion-district",
-        "name": "Ion District",
-        "url": "https://iondistrict.com"
-      },
-      "venue": {
-        "name": "Ion",
-        "address": "4201 Main St",
-        "city": "Houston",
-        "state": "TX",
-        "zip": "77002",
-        "url": "https://iondistrict.com"
-      },
-      "url": "https://iondistrict.com/event/holiday-block-party-at-the-ion/",
-      "register_url": "https://luma.com/uwm74mc5",
-      "categories": [
-        "startup"
-      ],
-      "sources": 1
-    },
     {
       "id": "tribe:iondistrict.com?id=10004092",
       "title": "Ion Networking with Cup of Joey",
