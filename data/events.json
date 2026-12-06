@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:23:29Z",
+  "generated_at": "2026-12-06T09:24:01Z",
   "events": [
     {
       "id": "ics:6kh906752ogvsi11pi9bbvopdl@google.com",
@@ -217,6 +217,31 @@
       },
       "categories": [
         "dev"
+      ],
+      "sources": 1
+    },
+    {
+      "id": "ics:event_317720020@meetup.com",
+      "title": "Houston Robotics Group Meeting @TXRX",
+      "excerpt": "Houston Robotics Group",
+      "start": "2026-12-12T20:00:00Z",
+      "end": "2026-12-13T00:00:00Z",
+      "group": {
+        "slug": "houston-robotics-group",
+        "name": "Houston Robotics Group",
+        "url": "https://www.meetup.com/houstonroboticsgroup/"
+      },
+      "venue": {
+        "name": "TXRX Labs",
+        "address": "6501 Navigation Blvd",
+        "city": "Houston",
+        "state": "TX",
+        "zip": "77011",
+        "url": "https://txrxlabs.org"
+      },
+      "url": "https://www.meetup.com/houstonroboticsgroup/events/317720020/",
+      "categories": [
+        "hardware"
       ],
       "sources": 1
     },
