@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:28:47Z",
+  "generated_at": "2026-12-07T21:24:22Z",
   "events": [
     {
       "id": "ics:6kh906752ogvsi11pi9bbvopdl@google.com",
@@ -273,8 +273,8 @@
     },
     {
       "id": "tribe:iondistrict.com?id=68760",
-      "title": "Houston Pitch Nights at The Ion: What Goes Into Your Pitch Deck",
-      "excerpt": "Hello friends!",
+      "title": "Houston Pitch Nights: Stories, then Slides",
+      "excerpt": "Great pitches don’t start with a deck. They start with a story. Stories to Slides is a pitch night where founders share the “why” behind their startup first, then show how it translates into their slides. Come see…",
       "start": "2026-12-16T00:00:00Z",
       "end": "2026-12-16T01:30:00Z",
       "group": {
@@ -291,7 +291,7 @@
         "url": "https://iondistrict.com"
       },
       "url": "https://iondistrict.com/event/houston-pitch-nights-at-the-ion-what-goes-into-your-pitch-deck-2/",
-      "register_url": "https://luma.com/fwo5t7zm",
+      "register_url": "https://luma.com/2a4urvwz",
       "categories": [
         "startup"
       ],
