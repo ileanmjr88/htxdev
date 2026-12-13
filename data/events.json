@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T21:25:45Z",
+  "generated_at": "2026-12-13T09:27:43Z",
   "events": [
     {
       "id": "tribe:iondistrict.com?id=68979",
@@ -780,6 +780,32 @@
       },
       "categories": [
         "dev"
+      ],
+      "sources": 1
+    },
+    {
+      "id": "tribe:iondistrict.com?id=10004986",
+      "title": "Upstream: Digital Tech Meetup at Second Draught",
+      "excerpt": "Upstream: Digital Tech Meetup – Monthly Social 🍻",
+      "start": "2027-02-11T23:30:00Z",
+      "end": "2027-02-12T02:00:00Z",
+      "group": {
+        "slug": "ion-district",
+        "name": "Ion District",
+        "url": "https://iondistrict.com"
+      },
+      "venue": {
+        "name": "Second Draught",
+        "address": "4201 Main St. Suite 130",
+        "city": "Houston",
+        "state": "TX",
+        "zip": "77002",
+        "url": "https://iondistrict.com/venue/second-draught/"
+      },
+      "url": "https://iondistrict.com/event/upstream-digital-tech-meetup-at-second-draught-3/2027-02-11/",
+      "register_url": "https://luma.com/timbergrove",
+      "categories": [
+        "startup"
       ],
       "sources": 1
     }
