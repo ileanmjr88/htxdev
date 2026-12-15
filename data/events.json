@@ -1,32 +1,6 @@
 {
-  "generated_at": "2026-12-14T21:25:28Z",
+  "generated_at": "2026-12-15T09:30:02Z",
   "events": [
-    {
-      "id": "tribe:iondistrict.com?id=68979",
-      "title": "SGSF’s 2026 Jingle \u0026 Mingle",
-      "excerpt": "Register here",
-      "start": "2026-12-15T00:00:00Z",
-      "end": "2026-12-15T02:00:00Z",
-      "group": {
-        "slug": "ion-district",
-        "name": "Ion District",
-        "url": "https://iondistrict.com"
-      },
-      "venue": {
-        "name": "Ion",
-        "address": "4201 Main St",
-        "city": "Houston",
-        "state": "TX",
-        "zip": "77002",
-        "url": "https://iondistrict.com"
-      },
-      "url": "https://iondistrict.com/event/sgsfs-2026-jingle-mingle/",
-      "register_url": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=q3A7nQ_4wkC-9bVZAvLEIYFQytoNhz9FkVeIK_xvZeBURTlYQUtYWE9XOFk5QjE5NkdTTTdJUFZEQy4u\u0026amp;route=shorturl",
-      "categories": [
-        "startup"
-      ],
-      "sources": 1
-    },
     {
       "id": "tribe:iondistrict.com?id=56228",
       "title": "Angel Investing 101",
@@ -401,6 +375,31 @@
       },
       "categories": [
         "dev"
+      ],
+      "sources": 1
+    },
+    {
+      "id": "ics:event_317828823@meetup.com",
+      "title": "Houston Robotics Group Meeting @TXRX",
+      "excerpt": "Houston Robotics Group",
+      "start": "2026-12-19T20:00:00Z",
+      "end": "2026-12-20T00:00:00Z",
+      "group": {
+        "slug": "houston-robotics-group",
+        "name": "Houston Robotics Group",
+        "url": "https://www.meetup.com/houstonroboticsgroup/"
+      },
+      "venue": {
+        "name": "TXRX Labs",
+        "address": "6501 Navigation Blvd",
+        "city": "Houston",
+        "state": "TX",
+        "zip": "77011",
+        "url": "https://txrxlabs.org"
+      },
+      "url": "https://www.meetup.com/houstonroboticsgroup/events/317828823/",
+      "categories": [
+        "hardware"
       ],
       "sources": 1
     },
@@ -806,6 +805,29 @@
       "register_url": "https://luma.com/timbergrove",
       "categories": [
         "startup"
+      ],
+      "sources": 1
+    },
+    {
+      "id": "ics:dunmq90cjgatqiqbbl2e5ra7eq@google.com_20270213T030000Z",
+      "title": "Houston Linux - Social at Finn MacCool's",
+      "excerpt": "Awesome HLUG party at Finn MacCool's! Food is whatever you want to bring. See you all there!",
+      "start": "2027-02-13T03:00:00Z",
+      "end": "2027-02-13T07:00:00Z",
+      "group": {
+        "slug": "houston-linux-user-group",
+        "name": "Houston Linux User Group",
+        "url": "https://www.houstonlinux.org/"
+      },
+      "venue": {
+        "name": "Finn MacCool’s Irish Bar",
+        "address": "1127 Eldridge Pkwy Suite 600",
+        "city": "Houston",
+        "state": "TX",
+        "zip": "77077"
+      },
+      "categories": [
+        "dev"
       ],
       "sources": 1
     }
