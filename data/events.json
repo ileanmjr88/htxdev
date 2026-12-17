@@ -1,58 +1,6 @@
 {
-  "generated_at": "2026-12-17T09:24:45Z",
+  "generated_at": "2026-12-17T21:23:11Z",
   "events": [
-    {
-      "id": "tribe:iondistrict.com?id=65698",
-      "title": "Houston Startup Speedrun",
-      "excerpt": "The Houston Startup Speedrun is an intensive and fast-paced program designed to provide both early-stage founders and aspiring entrepreneurs with a comprehensive understanding of the Startup Founder’s Journey and the…",
-      "start": "2026-12-17T15:00:00Z",
-      "end": "2026-12-18T01:00:00Z",
-      "group": {
-        "slug": "ion-district",
-        "name": "Ion District",
-        "url": "https://iondistrict.com"
-      },
-      "venue": {
-        "name": "Ion",
-        "address": "4201 Main St",
-        "city": "Houston",
-        "state": "TX",
-        "zip": "77002",
-        "url": "https://iondistrict.com"
-      },
-      "url": "https://iondistrict.com/event/houston-startup-speedrun-11/",
-      "register_url": "https://www.eventbrite.com/e/wades-houston-startup-speedrun-at-the-ion-tickets-1988360089553?aff=erelexpmlt",
-      "categories": [
-        "startup"
-      ],
-      "sources": 1
-    },
-    {
-      "id": "tribe:iondistrict.com?id=68765",
-      "title": "Women In Wealth",
-      "excerpt": "WOMEN IN WEALTH SERIES",
-      "start": "2026-12-17T17:00:00Z",
-      "end": "2026-12-17T20:00:00Z",
-      "group": {
-        "slug": "ion-district",
-        "name": "Ion District",
-        "url": "https://iondistrict.com"
-      },
-      "venue": {
-        "name": "Ion",
-        "address": "4201 Main St",
-        "city": "Houston",
-        "state": "TX",
-        "zip": "77002",
-        "url": "https://iondistrict.com"
-      },
-      "url": "https://iondistrict.com/event/women-in-wealth-3/",
-      "register_url": "https://www.eventbrite.com/e/women-in-wealth-tickets-2000660707031",
-      "categories": [
-        "startup"
-      ],
-      "sources": 1
-    },
     {
       "id": "tribe:iondistrict.com?id=10005306",
       "title": "Houston Linux User Group",
@@ -586,6 +534,32 @@
       },
       "categories": [
         "dev"
+      ],
+      "sources": 1
+    },
+    {
+      "id": "tribe:iondistrict.com?id=69152",
+      "title": "Houston Pitch Nights at The Ion: Reverse Pitch",
+      "excerpt": "Let’s flip the traditional startup pitch on its head: instead of selling investors on why they should back you, founders get 3 minutes to make the honest case for why they shouldn’t.",
+      "start": "2027-01-27T00:00:00Z",
+      "end": "2027-01-27T02:00:00Z",
+      "group": {
+        "slug": "ion-district",
+        "name": "Ion District",
+        "url": "https://iondistrict.com"
+      },
+      "venue": {
+        "name": "Ion",
+        "address": "4201 Main St",
+        "city": "Houston",
+        "state": "TX",
+        "zip": "77002",
+        "url": "https://iondistrict.com"
+      },
+      "url": "https://iondistrict.com/event/houston-pitch-nights-at-the-ion-reverse-pitch/",
+      "register_url": "https://luma.com/tdifytvf",
+      "categories": [
+        "startup"
       ],
       "sources": 1
     },
