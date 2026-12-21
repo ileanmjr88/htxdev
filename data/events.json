@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:27:00Z",
+  "generated_at": "2026-12-21T21:23:20Z",
   "events": [
     {
       "id": "html:fourth-wednesday_20261224T000000Z",
@@ -156,6 +156,32 @@
       },
       "categories": [
         "dev"
+      ],
+      "sources": 1
+    },
+    {
+      "id": "tribe:iondistrict.com?id=69144",
+      "title": "What CEOs, CROs and CCOs Need to Change About Business Development",
+      "excerpt": "Higher revenue targets won’t fix an outdated BD strategy. Discover what CEOs, CROs and CCOs need to change to drive revenue growth in 2027.",
+      "start": "2027-01-12T18:00:00Z",
+      "end": "2027-01-12T19:00:00Z",
+      "group": {
+        "slug": "ion-district",
+        "name": "Ion District",
+        "url": "https://iondistrict.com"
+      },
+      "venue": {
+        "name": "Ion",
+        "address": "4201 Main St",
+        "city": "Houston",
+        "state": "TX",
+        "zip": "77002",
+        "url": "https://iondistrict.com"
+      },
+      "url": "https://iondistrict.com/event/what-ceos-cros-and-ccos-need-to-change-about-business-development/",
+      "register_url": "https://www.eventbrite.com/e/what-ceos-cros-and-ccos-need-to-change-about-business-development-tickets-2006077413546?aff=oddtdtcreator",
+      "categories": [
+        "startup"
       ],
       "sources": 1
     },
