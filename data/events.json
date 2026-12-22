@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T21:23:20Z",
+  "generated_at": "2026-12-22T09:25:09Z",
   "events": [
     {
       "id": "html:fourth-wednesday_20261224T000000Z",
@@ -487,6 +487,29 @@
       "excerpt": "Awesome HLUG party at Finn MacCool's! Food is whatever you want to bring. See you all there!",
       "start": "2027-02-13T03:00:00Z",
       "end": "2027-02-13T07:00:00Z",
+      "group": {
+        "slug": "houston-linux-user-group",
+        "name": "Houston Linux User Group",
+        "url": "https://www.houstonlinux.org/"
+      },
+      "venue": {
+        "name": "Finn MacCool’s Irish Bar",
+        "address": "1127 Eldridge Pkwy Suite 600",
+        "city": "Houston",
+        "state": "TX",
+        "zip": "77077"
+      },
+      "categories": [
+        "dev"
+      ],
+      "sources": 1
+    },
+    {
+      "id": "ics:dunmq90cjgatqiqbbl2e5ra7eq@google.com_20270220T030000Z",
+      "title": "Houston Linux - Social at Finn MacCool's",
+      "excerpt": "Awesome HLUG party at Finn MacCool's! Food is whatever you want to bring. See you all there!",
+      "start": "2027-02-20T03:00:00Z",
+      "end": "2027-02-20T07:00:00Z",
       "group": {
         "slug": "houston-linux-user-group",
         "name": "Houston Linux User Group",
