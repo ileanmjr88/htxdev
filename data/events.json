@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T21:23:19Z",
+  "generated_at": "2026-12-25T09:25:13Z",
   "events": [
     {
       "id": "ics:dunmq90cjgatqiqbbl2e5ra7eq@google.com",
@@ -44,6 +44,31 @@
       },
       "categories": [
         "dev"
+      ],
+      "sources": 1
+    },
+    {
+      "id": "ics:event_317949374@meetup.com",
+      "title": "Houston Robotics Group Meeting @TXRX",
+      "excerpt": "Houston Robotics Group",
+      "start": "2026-12-26T20:00:00Z",
+      "end": "2026-12-27T00:00:00Z",
+      "group": {
+        "slug": "houston-robotics-group",
+        "name": "Houston Robotics Group",
+        "url": "https://www.meetup.com/houstonroboticsgroup/"
+      },
+      "venue": {
+        "name": "TXRX Labs",
+        "address": "6501 Navigation Blvd",
+        "city": "Houston",
+        "state": "TX",
+        "zip": "77011",
+        "url": "https://txrxlabs.org"
+      },
+      "url": "https://www.meetup.com/houstonroboticsgroup/events/317949374/",
+      "categories": [
+        "hardware"
       ],
       "sources": 1
     },
@@ -332,6 +357,31 @@
       },
       "categories": [
         "dev"
+      ],
+      "sources": 1
+    },
+    {
+      "id": "bevy:usergroups.snowflake.com/events/details/snowflake-houston-presents-houston-snowflake-user-group-2027-relaunch-autonomous-ai-in-action/",
+      "title": "Houston Snowflake User Group 2027 Relaunch: Autonomous AI in Action",
+      "excerpt": "🚀 From Blackouts to Bottlenecks: Live AI Agents Transforming Real-Time Decisions❄️ Join us to officially kick off 2027 f...",
+      "start": "2027-01-26T23:30:00Z",
+      "end": "2027-01-27T01:30:00Z",
+      "group": {
+        "slug": "snowflake-houston",
+        "name": "Snowflake Houston User Group",
+        "url": "https://usergroups.snowflake.com/houston/"
+      },
+      "venue": {
+        "name": "Ion",
+        "address": "4201 Main St",
+        "city": "Houston",
+        "state": "TX",
+        "zip": "77002",
+        "url": "https://iondistrict.com"
+      },
+      "url": "https://usergroups.snowflake.com/events/details/snowflake-houston-presents-houston-snowflake-user-group-2027-relaunch-autonomous-ai-in-action/",
+      "categories": [
+        "data"
       ],
       "sources": 1
     },
