@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:23:12Z",
+  "generated_at": "2026-12-27T09:23:58Z",
   "events": [
     {
       "id": "html:fifth-wednesday_20261231T000000Z",
@@ -242,7 +242,7 @@
     },
     {
       "id": "tribe:iondistrict.com?id=68111",
-      "title": "Houston Open Source Society Meetup",
+      "title": "Houston Open Source Society, Third Wednesday",
       "excerpt": "The Houston Open Source Society (HOSS) is a society dedicated to promoting open source software education, development, and support. We profess collaborative coding practices, user-ownership of data and software, and…",
       "start": "2027-01-21T00:00:00Z",
       "end": "2027-01-21T02:00:00Z",
@@ -264,7 +264,7 @@
       "categories": [
         "dev"
       ],
-      "sources": 1
+      "sources": 2
     },
     {
       "id": "ics:dunmq90cjgatqiqbbl2e5ra7eq@google.com_20270123T030000Z",
@@ -337,6 +337,28 @@
       "register_url": "https://luma.com/tdifytvf",
       "categories": [
         "startup"
+      ],
+      "sources": 1
+    },
+    {
+      "id": "html:fourth-wednesday_20270128T000000Z",
+      "title": "Houston Open Source Society, Fourth Wednesday",
+      "start": "2027-01-28T00:00:00Z",
+      "group": {
+        "slug": "houston-open-source-society",
+        "name": "Houston Open Source Society",
+        "url": "https://houstonopensourcesociety.com"
+      },
+      "venue": {
+        "name": "Bayland Community Center",
+        "address": "6400 Bissonnet Street",
+        "city": "Houston",
+        "state": "TX",
+        "zip": "77074",
+        "url": "https://cp4.harriscountytx.gov/Community-Centers/Community-Center/bayland-community-center"
+      },
+      "categories": [
+        "dev"
       ],
       "sources": 1
     },
