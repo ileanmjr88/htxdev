@@ -1,28 +1,6 @@
 {
-  "generated_at": "2026-12-30T21:24:13Z",
+  "generated_at": "2026-12-31T09:24:50Z",
   "events": [
-    {
-      "id": "html:fifth-wednesday_20261231T000000Z",
-      "title": "Houston Open Source Society, Fifth Wednesday",
-      "start": "2026-12-31T00:00:00Z",
-      "group": {
-        "slug": "houston-open-source-society",
-        "name": "Houston Open Source Society",
-        "url": "https://houstonopensourcesociety.com"
-      },
-      "venue": {
-        "name": "Bayland Community Center",
-        "address": "6400 Bissonnet Street",
-        "city": "Houston",
-        "state": "TX",
-        "zip": "77074",
-        "url": "https://cp4.harriscountytx.gov/Community-Centers/Community-Center/bayland-community-center"
-      },
-      "categories": [
-        "dev"
-      ],
-      "sources": 1
-    },
     {
       "id": "ics:dunmq90cjgatqiqbbl2e5ra7eq@google.com_20270102T030000Z",
       "title": "Houston Linux - Social at Finn MacCool's",
