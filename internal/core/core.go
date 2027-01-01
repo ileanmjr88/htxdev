@@ -15,24 +15,12 @@ const (
 	KindTribe SourceKind = "tribe"
 	KindICS   SourceKind = "ics"
 
-	// KindHTML is a page scraped for its semantic markup rather than a feed.
-	// It exists for exactly one source, Houston Open Source Society, who
-	// publish no calendar but do publish <time datetime="..."> on their
-	// meetings page. That is machine-readable markup with a spec behind it,
-	// not a regex over prose, which is the line between this being reasonable
-	// and being a scraper to maintain forever.
-	//
-	// Still the worst kind of source to have, and the standing preference is
-	// to ask a group for an ICS feed first. Retire this the day HOSS ships one.
-	KindHTML SourceKind = "html"
-
 	// KindBevy is a chapter on Bevy, the event platform behind Snowflake's
 	// user groups and Google Developer Groups among others. Bevy publishes no
 	// calendar feed and its robots.txt closes /api/, so the chapter page is
 	// read for links to its events, and each event page for the schema.org
-	// Event it carries as JSON-LD. Structured data with a spec behind it, the
-	// same line KindHTML stands on, and one request per event, which is its
-	// cost.
+	// Event it carries as JSON-LD. Structured data with a spec behind it, and
+	// one request per event, which is its cost.
 	KindBevy SourceKind = "bevy"
 )
 

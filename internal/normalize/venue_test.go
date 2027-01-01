@@ -49,11 +49,15 @@ func TestResolveVenueAgainstLiveStrings(t *testing.T) {
 		{"ics flat string, address not a room", []string{"Finn MacCool’s Irish Bar, 1127 Eldridge Pkwy Suite 600, Houston, TX 77077, USA"}, "Finn MacCool’s Irish Bar", ""},
 		{"ics flat string, uncurated venue", []string{"Sesh Coworking, 2808 Caroline St #100, Houston, TX 77004, USA"}, "Sesh Coworking", ""},
 
-		// html, HOSS. Plain names, one of which is already curated by alias.
-		{"hoss curated by name", []string{"Improving Houston"}, "Improving Houston", ""},
-		{"hoss curated by alias", []string{"The Ion"}, "Ion", ""},
-		{"hoss discovered", []string{"Zion Lutheran Church"}, "Zion Lutheran Church", ""},
-		{"hoss discovered, two words", []string{"Bayland Community Center"}, "Bayland Community Center", ""},
+		// HOSS's ICS LOCATION strings: curated venue first, street address after.
+		{"hoss ics, improving houston", []string{"Improving Houston, 10111 Richmond Avenue, Suite 100, Houston, Texas 77042"}, "Improving Houston", ""},
+		{"hoss ics, the ion alias", []string{"The Ion, 4201 Main Street; Houston, TX 77002"}, "Ion", ""},
+
+		// Plain venue names (no comma or dash), matching curated name/alias or discovered.
+		{"plain curated by name", []string{"Improving Houston"}, "Improving Houston", ""},
+		{"plain curated by alias", []string{"The Ion"}, "Ion", ""},
+		{"plain discovered", []string{"Zion Lutheran Church"}, "Zion Lutheran Church", ""},
+		{"plain discovered, two words", []string{"Bayland Community Center"}, "Bayland Community Center", ""},
 
 		// Uncurated venues keep their names. The architecture expects venues
 		// to be discovered from event data and curated only when a name needs

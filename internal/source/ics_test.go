@@ -641,3 +641,80 @@ func TestParseICSAgainstEmptyMeetupFixture(t *testing.T) {
 		t.Errorf("name = %q, want the calendar name to decode anyway", feed.Name)
 	}
 }
+
+// HOSS's Zola-generated calendar, which replaced the custom HTML meetings
+// scraper on 2026-12-31. Every Wednesday for the year is pre-expanded as a
+// concrete VEVENT in UTC, including an explicit STATUS:CANCELLED entry for
+// Thanksgiving Eve.
+func TestParseICSAgainstHOSSFixture(t *testing.T) {
+	loc := chicago(t)
+	from := time.Date(2027, 1, 1, 0, 0, 0, 0, time.UTC)
+	until := time.Date(2028, 1, 1, 0, 0, 0, 0, time.UTC)
+
+	feed := parseFixture(t, "hoss-calendar.ics", from, until)
+
+	if len(feed.Skipped) != 0 {
+		t.Fatalf("skipped = %v, want none", feed.Skipped)
+	}
+	// 52 Wednesdays in 2027 minus Thanksgiving Eve (STATUS:CANCELLED).
+	if len(feed.Events) != 51 {
+		t.Fatalf("got %d events, want 51 (52 VEVENTs minus 1 cancelled)", len(feed.Events))
+	}
+	if feed.Name != "Houston Open Source Society" {
+		t.Errorf("name = %q, want Houston Open Source Society", feed.Name)
+	}
+
+	var sawCDT, sawCST bool
+	for _, e := range feed.Events {
+		if e.UpstreamID == "wednesday-2027-11-24@www.houstonopensourcesociety.com" {
+			t.Errorf("Thanksgiving Eve meeting was STATUS:CANCELLED and must not be returned")
+		}
+		local := e.Start.In(loc)
+		if local.Weekday() != time.Wednesday || local.Hour() != 18 || local.Minute() != 0 {
+			t.Errorf("event %q starts %s, want Wednesday 18:00 local", e.UpstreamID, local)
+		}
+		switch local.Format("MST") {
+		case "CDT":
+			sawCDT = true
+		case "CST":
+			sawCST = true
+		}
+
+		// Third Wednesday at The Ion runs 2 hours; every other slot runs 3.
+		wantDur := 3 * time.Hour
+		if strings.Contains(e.Title, "Third Wednesday") {
+			wantDur = 2 * time.Hour
+		}
+		if got := e.End.Sub(e.Start); got != wantDur {
+			t.Errorf("event %q duration = %v, want %v", e.UpstreamID, got, wantDur)
+		}
+		if e.URL == "" || len(e.Venues) != 1 || e.Venues[0].Name == "" {
+			t.Errorf("event %q missing URL or venue: url=%q venues=%+v", e.UpstreamID, e.URL, e.Venues)
+		}
+	}
+	if !sawCDT || !sawCST {
+		t.Errorf("sawCDT=%v sawCST=%v, want both across a full year", sawCDT, sawCST)
+	}
+
+	// Spot-check unescaping and unfolding on a Third Wednesday entry, which
+	// carries both an escaped comma and an escaped semicolon in LOCATION.
+	var foundThird bool
+	for _, e := range feed.Events {
+		if e.UpstreamID != "wednesday-2027-01-20@www.houstonopensourcesociety.com" {
+			continue
+		}
+		foundThird = true
+		if e.Title != "HOSS Third Wednesday Meeting" {
+			t.Errorf("title = %q", e.Title)
+		}
+		if e.URL != "https://www.houstonopensourcesociety.com/meetings/wednesday/third/" {
+			t.Errorf("url = %q", e.URL)
+		}
+		if got, want := e.Venues[0].Name, "The Ion, 4201 Main Street; Houston, TX 77002"; got != want {
+			t.Errorf("venue = %q, want %q", got, want)
+		}
+	}
+	if !foundThird {
+		t.Error("did not find wednesday-2027-01-20@www.houstonopensourcesociety.com")
+	}
+}

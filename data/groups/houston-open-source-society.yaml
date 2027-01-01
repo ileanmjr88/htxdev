@@ -13,28 +13,22 @@ verified_at: 2026-09-17
 aliases:
   - HOSS
   - "Houston OSS"
-# Meets weekly on Wednesdays. Publishes NO calendar: atom.xml is talk
-# write-ups and member bios, re-checked 2026-09-17 and still true.
+# Meets weekly on Wednesdays. Originally read as HTML from /meetings/ because
+# HOSS published no calendar, only <time datetime="..."> on five meeting cards.
 #
-# What /meetings/ does publish is five meeting cards, one per weekly slot,
-# each carrying <time datetime="2026-10-07T18:00:00-05:00">. That is
-# semantic HTML with a spec behind it and a real UTC offset, so reading it
-# is not the same act as pattern matching over prose. kind: html exists for
-# this one source and nothing else.
+# Switched to kind: ics on 2026-12-31 after HOSS shipped /calendar.ics, a
+# Zola-generated iCalendar feed covering every Wednesday meeting for the year
+# with UTC start/end times, per-slot URLs, full venue addresses, and explicit
+# STATUS:CANCELLED entries (e.g. Thanksgiving Eve). All 52 VEVENTs in the
+# 2027 feed were read on switchover; every entry is a real HOSS Wednesday
+# meeting, and internal/source/hoss.go (plus kind: html) was retired.
 #
-# What you get is a schedule, not a calendar: the next date for each slot,
-# roughly five events covering about a month, refreshed every sync. Less
-# than the other sources give and it is all there is.
-#
-# STILL ASK THEM FOR AN ICS FEED. They're an open source group with a
-# Discord; it's a small favor, and the day they ship one this source
-# becomes `kind: ics` and internal/source/hoss.go gets deleted. That is the
-# goal, not this.
-#
-# Venues rotate by week and one of them is already curated here: the Third
-# Wednesday is at "The Ion", which is the alias on the `ion` venue above.
+# Venues rotate by week and all four regular locations are curated in
+# data/venues/ (Improving Houston, Zion Lutheran Church, Ion via "The Ion",
+# and Bayland Community Center). The Third Wednesday at The Ion also arrives
+# from Ion's feed and deduplicates on (group, start).
 sources:
-  - kind: html
-    url: https://houstonopensourcesociety.com/meetings/
+  - kind: ics
+    url: https://www.houstonopensourcesociety.com/calendar.ics
     priority: 10
     enabled: true

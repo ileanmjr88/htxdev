@@ -15,7 +15,7 @@ import (
 const (
 	ionFeed  = "https://iondistrict.com/wp-json/tribe/events/v1/events"
 	hlugFeed = "https://calendar.google.com/calendar/ical/houstonlinuxusergroup%40gmail.com/public/basic.ics"
-	hossFeed = "https://houstonopensourcesociety.com/meetings/"
+	hossFeed = "https://www.houstonopensourcesociety.com/calendar.ics"
 )
 
 func testRegistry() *registry.Registry {
@@ -35,7 +35,7 @@ func testRegistry() *registry.Registry {
 		Sources: []core.Source{
 			{GroupSlug: "ion-district", Kind: core.KindTribe, URL: ionFeed, Priority: 50, Enabled: true},
 			{GroupSlug: "houston-linux-user-group", Kind: core.KindICS, URL: hlugFeed, Priority: 10, Enabled: true},
-			{GroupSlug: "houston-open-source-society", Kind: core.KindHTML, URL: hossFeed, Priority: 10, Enabled: true},
+			{GroupSlug: "houston-open-source-society", Kind: core.KindICS, URL: hossFeed, Priority: 10, Enabled: true},
 		},
 	}
 }
@@ -139,8 +139,8 @@ func TestSameInstantDifferentGroupsStaySeparate(t *testing.T) {
 	start := at("2026-10-21T23:00:00Z")
 	events, _, problems := New(testRegistry(), nil).Events([]core.RawEvent{
 		{SourceKey: hlugFeed, UpstreamID: "hlug-oct21", Title: "Houston Linux - User Meeting", Start: start},
-		{SourceKey: hossFeed, UpstreamID: "third-wednesday_20261021T230000Z",
-			Title: "Houston Open Source Society, Third Wednesday", Start: start},
+		{SourceKey: hossFeed, UpstreamID: "wednesday-2027-01-20@www.houstonopensourcesociety.com",
+			Title: "HOSS Third Wednesday Meeting", Start: start},
 	})
 	if len(problems) != 0 {
 		t.Fatalf("problems = %v", problems)
