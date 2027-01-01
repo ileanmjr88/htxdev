@@ -82,7 +82,7 @@ func ParseBevyChapter(r io.Reader, base *url.URL) ([]string, error) {
 	walk(doc)
 
 	if len(out) == 0 {
-		// Fatal, for the reason ParseHOSS gives. Every chapter lists its past
+		// Fatal, like a missing BEGIN:VCALENDAR. Every chapter lists its past
 		// events, so a page with no event links at all is a redesign rather
 		// than a quiet chapter, and reporting zero events would read
 		// downstream as the chapter cancelling everything.
@@ -343,4 +343,16 @@ func canonicalURL(doc *html.Node) string {
 	}
 	walk(doc)
 	return found
+}
+
+func attr(n *html.Node, key string) string {
+	if n == nil {
+		return ""
+	}
+	for _, a := range n.Attr {
+		if a.Key == key {
+			return a.Val
+		}
+	}
+	return ""
 }

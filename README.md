@@ -36,13 +36,11 @@ data/groups/*.yaml → fetch → decode → dedupe → htxdev.db ─┬→ data/
    list of groups             per format       history    └→ htxdev serve     /api/v1/events.json
 ```
 
-Four decoders cover every source. iCalendar, which Meetup and Google Calendar
-both emit; The Events Calendar's JSON API, which WordPress sites expose; one
-HTML reader for a single group that publishes no calendar at all but does
-publish `<time datetime="...">` on its meetings page; and a reader for Bevy, the
-platform behind Snowflake's user groups and Google Developer Groups, which takes
-the schema.org JSON-LD from each event page. Adding a group is one YAML file,
-not code.
+Three decoders cover every source. iCalendar, which Meetup, Google Calendar,
+and static sites like HOSS emit; The Events Calendar's JSON API, which
+WordPress sites expose; and a reader for Bevy, the platform behind Snowflake's
+user groups and Google Developer Groups, which takes the schema.org JSON-LD
+from each event page. Adding a group is one YAML file, not code.
 
 Dedupe is keyed on the group and the start instant, never the title, because
 the same meeting arrives as "Houston Linux User Group" from one feed and

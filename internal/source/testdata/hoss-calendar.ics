@@ -1,0 +1,759 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Houston Open Source Society//Zola//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Houston Open Source Society
+X-WR-CALNAME:Houston Open Source Society
+DESCRIPTION:Every Wednesday meeting of the Houston Open Source Society
+X-WR-CALDESC:Every Wednesday meeting of the Houston Open Source Society
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/
+SOURCE;VALUE=URI:https://www.houstonopensourcesociety.com/calendar.ics
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:wednesday-2027-01-06@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270107T000000Z
+DTEND:20270107T030000Z
+SUMMARY:HOSS First Wednesday Meeting
+DESCRIPTION:Meeting details for the Houston Open Source Society monthly 
+ meetup at Improving Houston.\n\nhttps://www.houstonopensourcesociety.com
+ /meetings/wednesday/first/
+LOCATION:Improving Houston\, 10111 Richmond Avenue\, Suite 100\, Houston
+ \, Texas 77042
+GEO:29.727843;-95.551627
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/first/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-02-03@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270204T000000Z
+DTEND:20270204T030000Z
+SUMMARY:HOSS First Wednesday Meeting
+DESCRIPTION:Meeting details for the Houston Open Source Society monthly 
+ meetup at Improving Houston.\n\nhttps://www.houstonopensourcesociety.com
+ /meetings/wednesday/first/
+LOCATION:Improving Houston\, 10111 Richmond Avenue\, Suite 100\, Houston
+ \, Texas 77042
+GEO:29.727843;-95.551627
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/first/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-03-03@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270304T000000Z
+DTEND:20270304T030000Z
+SUMMARY:HOSS First Wednesday Meeting
+DESCRIPTION:Meeting details for the Houston Open Source Society monthly 
+ meetup at Improving Houston.\n\nhttps://www.houstonopensourcesociety.com
+ /meetings/wednesday/first/
+LOCATION:Improving Houston\, 10111 Richmond Avenue\, Suite 100\, Houston
+ \, Texas 77042
+GEO:29.727843;-95.551627
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/first/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-04-07@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270407T230000Z
+DTEND:20270408T020000Z
+SUMMARY:HOSS First Wednesday Meeting
+DESCRIPTION:Meeting details for the Houston Open Source Society monthly 
+ meetup at Improving Houston.\n\nhttps://www.houstonopensourcesociety.com
+ /meetings/wednesday/first/
+LOCATION:Improving Houston\, 10111 Richmond Avenue\, Suite 100\, Houston
+ \, Texas 77042
+GEO:29.727843;-95.551627
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/first/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-05-05@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270505T230000Z
+DTEND:20270506T020000Z
+SUMMARY:HOSS First Wednesday Meeting
+DESCRIPTION:Meeting details for the Houston Open Source Society monthly 
+ meetup at Improving Houston.\n\nhttps://www.houstonopensourcesociety.com
+ /meetings/wednesday/first/
+LOCATION:Improving Houston\, 10111 Richmond Avenue\, Suite 100\, Houston
+ \, Texas 77042
+GEO:29.727843;-95.551627
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/first/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-06-02@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270602T230000Z
+DTEND:20270603T020000Z
+SUMMARY:HOSS First Wednesday Meeting
+DESCRIPTION:Meeting details for the Houston Open Source Society monthly 
+ meetup at Improving Houston.\n\nhttps://www.houstonopensourcesociety.com
+ /meetings/wednesday/first/
+LOCATION:Improving Houston\, 10111 Richmond Avenue\, Suite 100\, Houston
+ \, Texas 77042
+GEO:29.727843;-95.551627
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/first/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-07-07@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270707T230000Z
+DTEND:20270708T020000Z
+SUMMARY:HOSS First Wednesday Meeting
+DESCRIPTION:Meeting details for the Houston Open Source Society monthly 
+ meetup at Improving Houston.\n\nhttps://www.houstonopensourcesociety.com
+ /meetings/wednesday/first/
+LOCATION:Improving Houston\, 10111 Richmond Avenue\, Suite 100\, Houston
+ \, Texas 77042
+GEO:29.727843;-95.551627
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/first/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-08-04@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270804T230000Z
+DTEND:20270805T020000Z
+SUMMARY:HOSS First Wednesday Meeting
+DESCRIPTION:Meeting details for the Houston Open Source Society monthly 
+ meetup at Improving Houston.\n\nhttps://www.houstonopensourcesociety.com
+ /meetings/wednesday/first/
+LOCATION:Improving Houston\, 10111 Richmond Avenue\, Suite 100\, Houston
+ \, Texas 77042
+GEO:29.727843;-95.551627
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/first/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-09-01@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270901T230000Z
+DTEND:20270902T020000Z
+SUMMARY:HOSS First Wednesday Meeting
+DESCRIPTION:Meeting details for the Houston Open Source Society monthly 
+ meetup at Improving Houston.\n\nhttps://www.houstonopensourcesociety.com
+ /meetings/wednesday/first/
+LOCATION:Improving Houston\, 10111 Richmond Avenue\, Suite 100\, Houston
+ \, Texas 77042
+GEO:29.727843;-95.551627
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/first/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-10-06@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20271006T230000Z
+DTEND:20271007T020000Z
+SUMMARY:HOSS First Wednesday Meeting
+DESCRIPTION:Meeting details for the Houston Open Source Society monthly 
+ meetup at Improving Houston.\n\nhttps://www.houstonopensourcesociety.com
+ /meetings/wednesday/first/
+LOCATION:Improving Houston\, 10111 Richmond Avenue\, Suite 100\, Houston
+ \, Texas 77042
+GEO:29.727843;-95.551627
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/first/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-11-03@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20271103T230000Z
+DTEND:20271104T020000Z
+SUMMARY:HOSS First Wednesday Meeting
+DESCRIPTION:Meeting details for the Houston Open Source Society monthly 
+ meetup at Improving Houston.\n\nhttps://www.houstonopensourcesociety.com
+ /meetings/wednesday/first/
+LOCATION:Improving Houston\, 10111 Richmond Avenue\, Suite 100\, Houston
+ \, Texas 77042
+GEO:29.727843;-95.551627
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/first/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-12-01@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20271202T000000Z
+DTEND:20271202T030000Z
+SUMMARY:HOSS First Wednesday Meeting
+DESCRIPTION:Meeting details for the Houston Open Source Society monthly 
+ meetup at Improving Houston.\n\nhttps://www.houstonopensourcesociety.com
+ /meetings/wednesday/first/
+LOCATION:Improving Houston\, 10111 Richmond Avenue\, Suite 100\, Houston
+ \, Texas 77042
+GEO:29.727843;-95.551627
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/first/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-01-13@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270114T000000Z
+DTEND:20270114T030000Z
+SUMMARY:HOSS Second Wednesday Meeting
+DESCRIPTION:Meeting details for the Houston Open Source Society monthly 
+ meetup at the Zion Lutheran Church\n\nhttps://www.houstonopensourcesocie
+ ty.com/meetings/wednesday/second/
+LOCATION:Zion Lutheran Church\, 3606 Beauchamp Blvd\, Houston\, TX 77009
+GEO:29.7902;-95.373892
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/second/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-02-10@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270211T000000Z
+DTEND:20270211T030000Z
+SUMMARY:HOSS Second Wednesday Meeting
+DESCRIPTION:Meeting details for the Houston Open Source Society monthly 
+ meetup at the Zion Lutheran Church\n\nhttps://www.houstonopensourcesocie
+ ty.com/meetings/wednesday/second/
+LOCATION:Zion Lutheran Church\, 3606 Beauchamp Blvd\, Houston\, TX 77009
+GEO:29.7902;-95.373892
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/second/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-03-10@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270311T000000Z
+DTEND:20270311T030000Z
+SUMMARY:HOSS Second Wednesday Meeting
+DESCRIPTION:Meeting details for the Houston Open Source Society monthly 
+ meetup at the Zion Lutheran Church\n\nhttps://www.houstonopensourcesocie
+ ty.com/meetings/wednesday/second/
+LOCATION:Zion Lutheran Church\, 3606 Beauchamp Blvd\, Houston\, TX 77009
+GEO:29.7902;-95.373892
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/second/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-04-14@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270414T230000Z
+DTEND:20270415T020000Z
+SUMMARY:HOSS Second Wednesday Meeting
+DESCRIPTION:Meeting details for the Houston Open Source Society monthly 
+ meetup at the Zion Lutheran Church\n\nhttps://www.houstonopensourcesocie
+ ty.com/meetings/wednesday/second/
+LOCATION:Zion Lutheran Church\, 3606 Beauchamp Blvd\, Houston\, TX 77009
+GEO:29.7902;-95.373892
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/second/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-05-12@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270512T230000Z
+DTEND:20270513T020000Z
+SUMMARY:HOSS Second Wednesday Meeting
+DESCRIPTION:Meeting details for the Houston Open Source Society monthly 
+ meetup at the Zion Lutheran Church\n\nhttps://www.houstonopensourcesocie
+ ty.com/meetings/wednesday/second/
+LOCATION:Zion Lutheran Church\, 3606 Beauchamp Blvd\, Houston\, TX 77009
+GEO:29.7902;-95.373892
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/second/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-06-09@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270609T230000Z
+DTEND:20270610T020000Z
+SUMMARY:HOSS Second Wednesday Meeting
+DESCRIPTION:Meeting details for the Houston Open Source Society monthly 
+ meetup at the Zion Lutheran Church\n\nhttps://www.houstonopensourcesocie
+ ty.com/meetings/wednesday/second/
+LOCATION:Zion Lutheran Church\, 3606 Beauchamp Blvd\, Houston\, TX 77009
+GEO:29.7902;-95.373892
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/second/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-07-14@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270714T230000Z
+DTEND:20270715T020000Z
+SUMMARY:HOSS Second Wednesday Meeting
+DESCRIPTION:Meeting details for the Houston Open Source Society monthly 
+ meetup at the Zion Lutheran Church\n\nhttps://www.houstonopensourcesocie
+ ty.com/meetings/wednesday/second/
+LOCATION:Zion Lutheran Church\, 3606 Beauchamp Blvd\, Houston\, TX 77009
+GEO:29.7902;-95.373892
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/second/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-08-11@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270811T230000Z
+DTEND:20270812T020000Z
+SUMMARY:HOSS Second Wednesday Meeting
+DESCRIPTION:Meeting details for the Houston Open Source Society monthly 
+ meetup at the Zion Lutheran Church\n\nhttps://www.houstonopensourcesocie
+ ty.com/meetings/wednesday/second/
+LOCATION:Zion Lutheran Church\, 3606 Beauchamp Blvd\, Houston\, TX 77009
+GEO:29.7902;-95.373892
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/second/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-09-08@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270908T230000Z
+DTEND:20270909T020000Z
+SUMMARY:HOSS Second Wednesday Meeting
+DESCRIPTION:Meeting details for the Houston Open Source Society monthly 
+ meetup at the Zion Lutheran Church\n\nhttps://www.houstonopensourcesocie
+ ty.com/meetings/wednesday/second/
+LOCATION:Zion Lutheran Church\, 3606 Beauchamp Blvd\, Houston\, TX 77009
+GEO:29.7902;-95.373892
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/second/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-10-13@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20271013T230000Z
+DTEND:20271014T020000Z
+SUMMARY:HOSS Second Wednesday Meeting
+DESCRIPTION:Meeting details for the Houston Open Source Society monthly 
+ meetup at the Zion Lutheran Church\n\nhttps://www.houstonopensourcesocie
+ ty.com/meetings/wednesday/second/
+LOCATION:Zion Lutheran Church\, 3606 Beauchamp Blvd\, Houston\, TX 77009
+GEO:29.7902;-95.373892
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/second/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-11-10@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20271111T000000Z
+DTEND:20271111T030000Z
+SUMMARY:HOSS Second Wednesday Meeting
+DESCRIPTION:Meeting details for the Houston Open Source Society monthly 
+ meetup at the Zion Lutheran Church\n\nhttps://www.houstonopensourcesocie
+ ty.com/meetings/wednesday/second/
+LOCATION:Zion Lutheran Church\, 3606 Beauchamp Blvd\, Houston\, TX 77009
+GEO:29.7902;-95.373892
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/second/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-12-08@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20271209T000000Z
+DTEND:20271209T030000Z
+SUMMARY:HOSS Second Wednesday Meeting
+DESCRIPTION:Meeting details for the Houston Open Source Society monthly 
+ meetup at the Zion Lutheran Church\n\nhttps://www.houstonopensourcesocie
+ ty.com/meetings/wednesday/second/
+LOCATION:Zion Lutheran Church\, 3606 Beauchamp Blvd\, Houston\, TX 77009
+GEO:29.7902;-95.373892
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/second/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-01-20@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270121T000000Z
+DTEND:20270121T020000Z
+SUMMARY:HOSS Third Wednesday Meeting
+DESCRIPTION:Meeting details for the Houston Open Source Society monthly 
+ meetup at The Ion.\n\nhttps://www.houstonopensourcesociety.com/meetings/
+ wednesday/third/
+LOCATION:The Ion\, 4201 Main Street\; Houston\, TX 77002
+GEO:29.734216;-95.382283
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/third/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-02-17@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270218T000000Z
+DTEND:20270218T020000Z
+SUMMARY:HOSS Third Wednesday Meeting
+DESCRIPTION:Meeting details for the Houston Open Source Society monthly 
+ meetup at The Ion.\n\nhttps://www.houstonopensourcesociety.com/meetings/
+ wednesday/third/
+LOCATION:The Ion\, 4201 Main Street\; Houston\, TX 77002
+GEO:29.734216;-95.382283
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/third/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-03-17@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270317T230000Z
+DTEND:20270318T010000Z
+SUMMARY:HOSS Third Wednesday Meeting
+DESCRIPTION:Meeting details for the Houston Open Source Society monthly 
+ meetup at The Ion.\n\nhttps://www.houstonopensourcesociety.com/meetings/
+ wednesday/third/
+LOCATION:The Ion\, 4201 Main Street\; Houston\, TX 77002
+GEO:29.734216;-95.382283
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/third/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-04-21@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270421T230000Z
+DTEND:20270422T010000Z
+SUMMARY:HOSS Third Wednesday Meeting
+DESCRIPTION:Meeting details for the Houston Open Source Society monthly 
+ meetup at The Ion.\n\nhttps://www.houstonopensourcesociety.com/meetings/
+ wednesday/third/
+LOCATION:The Ion\, 4201 Main Street\; Houston\, TX 77002
+GEO:29.734216;-95.382283
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/third/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-05-19@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270519T230000Z
+DTEND:20270520T010000Z
+SUMMARY:HOSS Third Wednesday Meeting
+DESCRIPTION:Meeting details for the Houston Open Source Society monthly 
+ meetup at The Ion.\n\nhttps://www.houstonopensourcesociety.com/meetings/
+ wednesday/third/
+LOCATION:The Ion\, 4201 Main Street\; Houston\, TX 77002
+GEO:29.734216;-95.382283
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/third/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-06-16@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270616T230000Z
+DTEND:20270617T010000Z
+SUMMARY:HOSS Third Wednesday Meeting
+DESCRIPTION:Meeting details for the Houston Open Source Society monthly 
+ meetup at The Ion.\n\nhttps://www.houstonopensourcesociety.com/meetings/
+ wednesday/third/
+LOCATION:The Ion\, 4201 Main Street\; Houston\, TX 77002
+GEO:29.734216;-95.382283
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/third/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-07-21@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270721T230000Z
+DTEND:20270722T010000Z
+SUMMARY:HOSS Third Wednesday Meeting
+DESCRIPTION:Meeting details for the Houston Open Source Society monthly 
+ meetup at The Ion.\n\nhttps://www.houstonopensourcesociety.com/meetings/
+ wednesday/third/
+LOCATION:The Ion\, 4201 Main Street\; Houston\, TX 77002
+GEO:29.734216;-95.382283
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/third/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-08-18@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270818T230000Z
+DTEND:20270819T010000Z
+SUMMARY:HOSS Third Wednesday Meeting
+DESCRIPTION:Meeting details for the Houston Open Source Society monthly 
+ meetup at The Ion.\n\nhttps://www.houstonopensourcesociety.com/meetings/
+ wednesday/third/
+LOCATION:The Ion\, 4201 Main Street\; Houston\, TX 77002
+GEO:29.734216;-95.382283
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/third/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-09-15@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270915T230000Z
+DTEND:20270916T010000Z
+SUMMARY:HOSS Third Wednesday Meeting
+DESCRIPTION:Meeting details for the Houston Open Source Society monthly 
+ meetup at The Ion.\n\nhttps://www.houstonopensourcesociety.com/meetings/
+ wednesday/third/
+LOCATION:The Ion\, 4201 Main Street\; Houston\, TX 77002
+GEO:29.734216;-95.382283
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/third/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-10-20@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20271020T230000Z
+DTEND:20271021T010000Z
+SUMMARY:HOSS Third Wednesday Meeting
+DESCRIPTION:Meeting details for the Houston Open Source Society monthly 
+ meetup at The Ion.\n\nhttps://www.houstonopensourcesociety.com/meetings/
+ wednesday/third/
+LOCATION:The Ion\, 4201 Main Street\; Houston\, TX 77002
+GEO:29.734216;-95.382283
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/third/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-11-17@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20271118T000000Z
+DTEND:20271118T020000Z
+SUMMARY:HOSS Third Wednesday Meeting
+DESCRIPTION:Meeting details for the Houston Open Source Society monthly 
+ meetup at The Ion.\n\nhttps://www.houstonopensourcesociety.com/meetings/
+ wednesday/third/
+LOCATION:The Ion\, 4201 Main Street\; Houston\, TX 77002
+GEO:29.734216;-95.382283
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/third/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-12-15@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20271216T000000Z
+DTEND:20271216T020000Z
+SUMMARY:HOSS Third Wednesday Meeting
+DESCRIPTION:Meeting details for the Houston Open Source Society monthly 
+ meetup at The Ion.\n\nhttps://www.houstonopensourcesociety.com/meetings/
+ wednesday/third/
+LOCATION:The Ion\, 4201 Main Street\; Houston\, TX 77002
+GEO:29.734216;-95.382283
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/third/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-01-27@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270128T000000Z
+DTEND:20270128T030000Z
+SUMMARY:HOSS Fourth Wednesday Meeting
+DESCRIPTION:Meeting details for the fourth Wednesday of each month\n\nht
+ tps://www.houstonopensourcesociety.com/meetings/wednesday/fourth/
+LOCATION:Bayland Community Center\, 6400 Bissonnet Street\, Houston\, TX
+  77074
+GEO:29.694996;-95.49642
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/fourth/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-02-24@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270225T000000Z
+DTEND:20270225T030000Z
+SUMMARY:HOSS Fourth Wednesday Meeting
+DESCRIPTION:Meeting details for the fourth Wednesday of each month\n\nht
+ tps://www.houstonopensourcesociety.com/meetings/wednesday/fourth/
+LOCATION:Bayland Community Center\, 6400 Bissonnet Street\, Houston\, TX
+  77074
+GEO:29.694996;-95.49642
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/fourth/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-03-24@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270324T230000Z
+DTEND:20270325T020000Z
+SUMMARY:HOSS Fourth Wednesday Meeting
+DESCRIPTION:Meeting details for the fourth Wednesday of each month\n\nht
+ tps://www.houstonopensourcesociety.com/meetings/wednesday/fourth/
+LOCATION:Bayland Community Center\, 6400 Bissonnet Street\, Houston\, TX
+  77074
+GEO:29.694996;-95.49642
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/fourth/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-04-28@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270428T230000Z
+DTEND:20270429T020000Z
+SUMMARY:HOSS Fourth Wednesday Meeting
+DESCRIPTION:Meeting details for the fourth Wednesday of each month\n\nht
+ tps://www.houstonopensourcesociety.com/meetings/wednesday/fourth/
+LOCATION:Bayland Community Center\, 6400 Bissonnet Street\, Houston\, TX
+  77074
+GEO:29.694996;-95.49642
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/fourth/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-05-26@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270526T230000Z
+DTEND:20270527T020000Z
+SUMMARY:HOSS Fourth Wednesday Meeting
+DESCRIPTION:Meeting details for the fourth Wednesday of each month\n\nht
+ tps://www.houstonopensourcesociety.com/meetings/wednesday/fourth/
+LOCATION:Bayland Community Center\, 6400 Bissonnet Street\, Houston\, TX
+  77074
+GEO:29.694996;-95.49642
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/fourth/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-06-23@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270623T230000Z
+DTEND:20270624T020000Z
+SUMMARY:HOSS Fourth Wednesday Meeting
+DESCRIPTION:Meeting details for the fourth Wednesday of each month\n\nht
+ tps://www.houstonopensourcesociety.com/meetings/wednesday/fourth/
+LOCATION:Bayland Community Center\, 6400 Bissonnet Street\, Houston\, TX
+  77074
+GEO:29.694996;-95.49642
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/fourth/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-07-28@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270728T230000Z
+DTEND:20270729T020000Z
+SUMMARY:HOSS Fourth Wednesday Meeting
+DESCRIPTION:Meeting details for the fourth Wednesday of each month\n\nht
+ tps://www.houstonopensourcesociety.com/meetings/wednesday/fourth/
+LOCATION:Bayland Community Center\, 6400 Bissonnet Street\, Houston\, TX
+  77074
+GEO:29.694996;-95.49642
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/fourth/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-08-25@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270825T230000Z
+DTEND:20270826T020000Z
+SUMMARY:HOSS Fourth Wednesday Meeting
+DESCRIPTION:Meeting details for the fourth Wednesday of each month\n\nht
+ tps://www.houstonopensourcesociety.com/meetings/wednesday/fourth/
+LOCATION:Bayland Community Center\, 6400 Bissonnet Street\, Houston\, TX
+  77074
+GEO:29.694996;-95.49642
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/fourth/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-09-22@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270922T230000Z
+DTEND:20270923T020000Z
+SUMMARY:HOSS Fourth Wednesday Meeting
+DESCRIPTION:Meeting details for the fourth Wednesday of each month\n\nht
+ tps://www.houstonopensourcesociety.com/meetings/wednesday/fourth/
+LOCATION:Bayland Community Center\, 6400 Bissonnet Street\, Houston\, TX
+  77074
+GEO:29.694996;-95.49642
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/fourth/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-10-27@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20271027T230000Z
+DTEND:20271028T020000Z
+SUMMARY:HOSS Fourth Wednesday Meeting
+DESCRIPTION:Meeting details for the fourth Wednesday of each month\n\nht
+ tps://www.houstonopensourcesociety.com/meetings/wednesday/fourth/
+LOCATION:Bayland Community Center\, 6400 Bissonnet Street\, Houston\, TX
+  77074
+GEO:29.694996;-95.49642
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/fourth/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-11-24@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20271125T000000Z
+DTEND:20271125T030000Z
+SUMMARY:CANCELLED: HOSS Fourth Wednesday Meeting
+DESCRIPTION:Cancelled: Thanksgiving Eve.\n\nhttps://www.houstonopensourc
+ esociety.com/meetings/wednesday/fourth/
+LOCATION:Bayland Community Center\, 6400 Bissonnet Street\, Houston\, TX
+  77074
+GEO:29.694996;-95.49642
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/fourth/
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-12-22@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20271223T000000Z
+DTEND:20271223T030000Z
+SUMMARY:HOSS Fourth Wednesday Meeting
+DESCRIPTION:Meeting details for the fourth Wednesday of each month\n\nht
+ tps://www.houstonopensourcesociety.com/meetings/wednesday/fourth/
+LOCATION:Bayland Community Center\, 6400 Bissonnet Street\, Houston\, TX
+  77074
+GEO:29.694996;-95.49642
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/fourth/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-03-31@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270331T230000Z
+DTEND:20270401T020000Z
+SUMMARY:HOSS Fifth Wednesday Meeting
+DESCRIPTION:Meeting details for the fifth Wednesday of each month (when 
+ applicable)\n\nhttps://www.houstonopensourcesociety.com/meetings/wednesd
+ ay/fifth/
+LOCATION:Bayland Community Center\, 6400 Bissonnet Street\, Houston\, TX
+  77074
+GEO:29.694996;-95.49642
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/fifth/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-06-30@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270630T230000Z
+DTEND:20270701T020000Z
+SUMMARY:HOSS Fifth Wednesday Meeting
+DESCRIPTION:Meeting details for the fifth Wednesday of each month (when 
+ applicable)\n\nhttps://www.houstonopensourcesociety.com/meetings/wednesd
+ ay/fifth/
+LOCATION:Bayland Community Center\, 6400 Bissonnet Street\, Houston\, TX
+  77074
+GEO:29.694996;-95.49642
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/fifth/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-09-29@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20270929T230000Z
+DTEND:20270930T020000Z
+SUMMARY:HOSS Fifth Wednesday Meeting
+DESCRIPTION:Meeting details for the fifth Wednesday of each month (when 
+ applicable)\n\nhttps://www.houstonopensourcesociety.com/meetings/wednesd
+ ay/fifth/
+LOCATION:Bayland Community Center\, 6400 Bissonnet Street\, Houston\, TX
+  77074
+GEO:29.694996;-95.49642
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/fifth/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:wednesday-2027-12-29@www.houstonopensourcesociety.com
+DTSTAMP:20261231T021626Z
+DTSTART:20271230T000000Z
+DTEND:20271230T030000Z
+SUMMARY:HOSS Fifth Wednesday Meeting
+DESCRIPTION:Meeting details for the fifth Wednesday of each month (when 
+ applicable)\n\nhttps://www.houstonopensourcesociety.com/meetings/wednesd
+ ay/fifth/
+LOCATION:Bayland Community Center\, 6400 Bissonnet Street\, Houston\, TX
+  77074
+GEO:29.694996;-95.49642
+URL:https://www.houstonopensourcesociety.com/meetings/wednesday/fifth/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

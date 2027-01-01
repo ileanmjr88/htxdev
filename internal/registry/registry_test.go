@@ -31,10 +31,8 @@ func TestRealRegistryIsValid(t *testing.T) {
 		t.Errorf("got %d enabled sources, want 15", got)
 	}
 
-	// HOSS publishes no calendar, so it is the one source read as HTML. This
-	// asserted "no sources at all" until 2026-09-17, when the decoder for
-	// their meetings page landed. If this ever goes back to ics, that is them
-	// having shipped a feed and this file getting simpler.
+	// HOSS used to be read as HTML until they shipped /calendar.ics on
+	// 2026-12-31, retiring kind: html altogether.
 	if _, ok := reg.Group("houston-open-source-society"); !ok {
 		t.Error("HOSS missing from the registry")
 	}
@@ -47,8 +45,8 @@ func TestRealRegistryIsValid(t *testing.T) {
 	if len(hoss) != 1 {
 		t.Fatalf("HOSS has %d sources, want 1", len(hoss))
 	}
-	if hoss[0].Kind != core.KindHTML {
-		t.Errorf("HOSS source kind = %q, want %q", hoss[0].Kind, core.KindHTML)
+	if hoss[0].Kind != core.KindICS {
+		t.Errorf("HOSS source kind = %q, want %q", hoss[0].Kind, core.KindICS)
 	}
 
 	// Snowflake's Houston chapter is the source kind: bevy exists for, added

@@ -143,7 +143,6 @@ type Fetcher interface {
 var fetchers = map[core.SourceKind]Fetcher{
 	core.KindTribe: tribeFetcher{},
 	core.KindICS:   icsFetcher{},
-	core.KindHTML:  hossFetcher{},
 	core.KindBevy:  bevyFetcher{delay: bevyCrawlDelay},
 }
 
@@ -162,8 +161,6 @@ func get(ctx context.Context, s core.Source, now time.Time) Result {
 type tribeFetcher struct{}
 
 type icsFetcher struct{}
-
-type hossFetcher struct{}
 
 // bevyFetcher carries its delay as a field rather than reading the constant,
 // so a test can build one with no delay without touching package state that
@@ -440,29 +437,6 @@ func (icsFetcher) Get(ctx context.Context, s core.Source, now time.Time) Result 
 	// having. A date this decoder cannot read is a format change whichever year
 	// it is in, and the ratio existing at all is to make a format change loud.
 	return finish(s, feed.Events, feed.Skipped, now, windowEnd)
-}
-
-// Get fetches HOSS's meetings page.
-//
-// Structurally identical to the ICS fetcher, because both are one request over
-// one document. The only thing that differs is which decoder runs, which is
-// exactly what the Fetcher interface is for, and the shared tail is in finish.
-//
-// This one reads HTML, which is the worst kind of source to depend on. See the
-// comment on ParseHOSS for why it is defensible here and why the goal is to
-// delete it.
-func (hossFetcher) Get(ctx context.Context, s core.Source, now time.Time) Result {
-	windowStart, windowEnd := window(now)
-
-	body, err := getBody(ctx, s.URL)
-	if err != nil {
-		return Result{Source: s, Err: err}
-	}
-	page, err := source.ParseHOSS(bytes.NewReader(body), windowStart, windowEnd)
-	if err != nil {
-		return Result{Source: s, Err: fmt.Errorf("parse %s: %w", s.URL, err)}
-	}
-	return finish(s, page.Events, page.Skipped, now, windowEnd)
 }
 
 // finish applies the ratio and the attribution stamp that every non-paginated
